@@ -1,0 +1,62 @@
+{
+  "nodes": [
+    {
+      "id": "",
+      "title": "\u9996\u9875",
+      "tags": [],
+      "group": 1
+    },
+    {
+      "id": "in-production/",
+      "title": "\u65bd\u5de5\u5217\u8868",
+      "tags": [],
+      "group": 1
+    },
+    {
+      "id": "chemistry/atomic-spectra/",
+      "title": "\u539f\u5b50\u5149\u8c31",
+      "tags": [],
+      "group": 1
+    },
+    {
+      "id": "chemistry/atomic-structure/",
+      "title": "\u539f\u5b50\u7ed3\u6784",
+      "tags": [],
+      "group": 1
+    },
+    {
+      "id": "chemistry/intro/",
+      "title": "\u7b80\u4ecb",
+      "tags": [],
+      "group": 1
+    },
+    {
+      "id": "chemistry/periodic-table/",
+      "title": "\u5143\u7d20\u5468\u671f\u8868",
+      "tags": [],
+      "group": 1
+    }
+  ],
+  "links": [
+    {
+      "source": "in-production/",
+      "target": "chemistry/atomic-structure/",
+      "value": 1
+    },
+    {
+      "source": "in-production/",
+      "target": "chemistry/atomic-spectra/",
+      "value": 1
+    },
+    {
+      "source": "in-production/",
+      "target": "chemistry/periodic-table/",
+      "value": 1
+    },
+    {
+      "source": "chemistry/atomic-spectra/",
+      "target": "chemistry/atomic-structure/",
+      "value": 1
+    }
+  ]
+}
