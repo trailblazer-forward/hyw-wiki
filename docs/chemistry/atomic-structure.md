@@ -32,10 +32,8 @@
 
 ## 关系
 
-```dot
+```neato
 graph {
-    layout=neato
-
     node [shape=ellipse, style="solid", fillcolor="none", fixedsize=true, label=""]
     A [width=5, height=3, pos="-0.5,0!"]
     B [width=3, height=2, pos="0,0!"]

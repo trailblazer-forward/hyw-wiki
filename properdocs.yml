@@ -39,6 +39,10 @@ theme:
         name: Switch to system preference
 plugins:
   - meta
+  - mkdocs_graphviz:
+      fences:
+        neato: neato
+  - search
 markdown_extensions:
   - toc:
       permalink: True
@@ -46,7 +50,6 @@ markdown_extensions:
       slugify: !!python/object/apply:pymdownx.slugs.slugify {}
       baselevel: 2
   - footnotes
-  - mkdocs_graphviz
   - pymdownx.arithmatex:
       generic: true
   - admonition

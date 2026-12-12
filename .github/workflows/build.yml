@@ -28,7 +28,7 @@ jobs:
       - name: Install graphviz
         run: |
           sudo apt update
-          sudo apt install -y graphviz
+          sudo apt install -y graphviz libgvplugin-neato-layout8
       - name: Page Build
         run: uv run properdocs build -v
       - name: Get Github App Token
