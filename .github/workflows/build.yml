@@ -16,16 +16,16 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.14'
-      - uses: astral-sh/setup-uv@v8.3.2
+      - uses: astral-sh/setup-uv@v10.4.2
       - name: Install Python dependencies
         run: uv sync
-      - name: Install graphviz
+      - name: Install package dependencies
         run: |
           sudo apt update
           sudo apt install -y graphviz libgvplugin-neato-layout8

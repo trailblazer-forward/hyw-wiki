@@ -22,6 +22,9 @@ theme:
     - navigation.instant.progress
     - navigation.tabs
     - content.footnote.tooltips
+    - search.suggest
+    - search.highlight
+    - search.share
   palette:
     - media: "(prefers-color-scheme)"
       toggle:
@@ -38,6 +41,11 @@ theme:
         icon: material/brightness-4
         name: Switch to system preference
 plugins:
+  - tags
+  - graph-view:
+      local_graph_depth: 2
+      show_tags: true
+      focus_on_hover: true
   - meta
   - mkdocs_graphviz:
       fences:
